@@ -41,6 +41,7 @@ I'm on a 2-year journey to become an **AI Engineer** — learning, building proj
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Machine_Learning-E92063?style=for-the-badge&logo=ml&logoColor=white)
 
 **Currently Learning**
 
