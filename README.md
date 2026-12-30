@@ -39,6 +39,7 @@ I'm on a 2-year journey to become an **AI Engineer** — learning, building proj
 
 **Learned**
 
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Machine_Learning-E92063?style=for-the-badge&logo=ml&logoColor=white)
@@ -50,7 +51,6 @@ I'm on a 2-year journey to become an **AI Engineer** — learning, building proj
 **Next Up**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)
 
 ---
